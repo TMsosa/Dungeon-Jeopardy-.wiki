@@ -2,7 +2,7 @@ Welcome to the Dungeon-Jeopardy- wiki!
 
 ****Questions & Categories for Jeopardy****
 
-American History - This Commander-in-Chief of the Continental Army later became the first President of the United States
+American History - This Commander-in-Chief of the Continental Army later became the first President of the United States  
      _Answer: Who was George Washington?_
 
 Celebrities - This famous actor just won his first Oscar after 26 years of acting.
